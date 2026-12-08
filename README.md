@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Business Card Generator — MVP starter
 
 This is a runnable **internship-demo MVP** with separate `frontend` and `backend` folders.
@@ -25,21 +25,27 @@ The supplied project brief describes a much larger commercial product. This star
 
 ## 1. Start backend
 Open terminal in `backend`:
+
 ```bash
 npm install
 ```
+
 Copy `.env.example` to `.env`, set `MONGO_URI` and a long random `JWT_SECRET`, then:
+
 ```bash
 npm run dev
 ```
+
 API runs at `http://localhost:5000`; health check: `http://localhost:5000/api/health`.
 
 ## 2. Start frontend
 Open a second terminal in `frontend`:
+
 ```bash
 npm install
 npm run dev
 ```
+
 Open the Vite URL (normally `http://localhost:5173`).
 
 The frontend expects the backend at `http://localhost:5000/api`. Change `VITE_API_URL` in `frontend/.env` if needed (copy `.env.example` to `.env`).
@@ -65,6 +71,3 @@ The frontend expects the backend at `http://localhost:5000/api`. Change `VITE_AP
 
 ## Security notes before deployment
 Use HTTPS, set a strong secret, configure exact CORS origins, add rate limiting and request validation, use managed secrets, and review privacy/legal requirements. This demo stores card data in MongoDB and does not implement billing or production-grade compliance.
-=======
-# businesscard
->>>>>>> ae42d3ad33fb1433001f398128896fe05f70b261
